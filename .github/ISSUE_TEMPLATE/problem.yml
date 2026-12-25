@@ -1,0 +1,39 @@
+name: Report a problem
+description: Something does not work, or shows wrong
+body:
+  - type: input
+    id: version
+    attributes:
+      label: The mod's version
+      description: It is in the zip's name and in the first line of README.txt.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you see, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Your graphics card
+    validations:
+      required: true
+  - type: dropdown
+    id: framegen
+    attributes:
+      label: Is Frame Generation on?
+      options: ["Yes", "No", "I do not know"]
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: GameOverlayKit.log
+      description: >
+        Copy it from the game's bin64 folder before you start the game again, because each start empties it. Look at it first: it names the
+        folder where your game is installed, and that path can hold your Windows user name. Drag the file into this box.
+    validations:
+      required: true
