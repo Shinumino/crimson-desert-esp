@@ -42,6 +42,10 @@ not the same, delete the zip.
 Open an issue here, or write on the mod's Nexus page. The form asks for what is needed. Look at `GameOverlayKit.log` before you post it: it
 names the folder where your game is installed, and that path can hold your Windows user name.
 
+## Contact
+
+Questions or ideas? Add me on Discord: [shinumino](https://discord.com/users/500345507353198612). For a bug, open an issue here, with the log.
+
 ## The code of others inside the mod
 
 Dear ImGui, stb, ProggyClean, ProggyForever, Zydis, Zycore and safetyhook. Their licences are in `LICENCES.txt`, here and in the zip.
