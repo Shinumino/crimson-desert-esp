@@ -1,5 +1,16 @@
 # What changed
 
+## 1.2.0, for Crimson Desert 2.07.03
+
+- When your pet goes away, for example when you get on your horse, its label goes too. Before, the label stayed where the pet had stood.
+- Labels show the name alone: "Bandit", not "Enemy: Bandit". The colour says the group. Dead creatures and your own mount keep their title. To
+  have all titles back, tick "Show titles" in the Creatures tab.
+- New line in the Creatures tab: Named NPCs. It labels people and bosses with a name of their own, not every "Merchant" or "Bandit". It works
+  only with the game in English.
+- The lists in the menu are in order from A to Z.
+
+To update from an older version: close the game and copy the new winmm.dll and GameOverlayKit.dll over the old ones. Your choices are kept.
+
 ## 1.1.0, for Crimson Desert 2.07.03
 
 - After a game update the screen says so: "This mod is for game version 2.07.03, and yours is another: some labels can be missing." Before, it

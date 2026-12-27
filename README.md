@@ -1,12 +1,12 @@
 # ESP mod for Crimson Desert
 
-Version 1.1.0, for Crimson Desert 2.07.03 on Steam. Free.
+Version 1.2.0, for Crimson Desert 2.07.03 on Steam. Free.
 
 It draws labels over the game: the names of the things around you, so you can find chests, items, people, animals and vehicles. A menu in the game
 (Ctrl+Shift+K) chooses what gets a label, how far, and in which colour. At first nothing is ticked, so nothing gets a label.
 Crimson Desert is a single-player game, and this mod works only in it.
 
-**Download:** `CrimsonDesertESP-1.1.0-for-game-2.07.03.zip` on the [Releases page](../../releases/latest). Do not use the green "Code" button or
+**Download:** `CrimsonDesertESP-1.2.0-for-game-2.07.03.zip` on the [Releases page](../../releases/latest). Do not use the green "Code" button or
 "Source code": they hold only these text pages. Read `README.txt` inside the zip before you install.
 
 ## Please read this first
@@ -21,10 +21,18 @@ Crimson Desert is a single-player game, and this mod works only in it.
 
 ## Check your download
 
-SHA-256 of `CrimsonDesertESP-1.1.0-for-game-2.07.03.zip`:
+SHA-256 of `CrimsonDesertESP-1.2.0-for-game-2.07.03.zip`:
 
 ```
-60464CE805625D8CAAE55F419AD9B0879BD25F4E250257946FDEEC7DBAE141DB
+D5083E936B4FA7BCA7D114743FDD647954EB4A330989B7DEBE8D5964ED693DF2
+```
+
+The files inside it:
+
+```
+winmm.dll           8955D16FAEE891FE8083392ADC619C02CAE97EFD2168DA09EF46B004F74151C9
+GameOverlayKit.dll  D24C15901A6571A39914D6B6E0E9C12784765367974CBDA174F35FEAC23B35EE
+gok_finder.exe      5B46E081352AB744FBBF57060078276193D934F8970277B55A13C353F5BB0B20
 ```
 
 To see the one of your file, open PowerShell, type `Get-FileHash` and a space, drag the zip into the window and press Enter. If the two are
@@ -37,9 +45,10 @@ not the same, delete the zip.
 - After a big Windows update, drag the bin64 folder onto `gok_finder.exe` again. Keep that file.
 - Steam's overlay (Shift+Tab) does not open while the mod is installed.
 - It does not work with ReShade, or any other mod, installed as dxgi.dll, or with another mod that uses a file named winmm.dll.
-- Names in Korean, Japanese, Chinese and Russian show as "?".
+- Names in Korean, Japanese, Chinese and Russian show as "?". Tick "Show titles" in the Creatures tab to see at least the group.
 - The menu's folders for objects and creatures are made from English words. With the game in another language most of those names are in one
   leftover folder. The search box finds them, but it takes plain letters only: type a part of the name that has no accent.
+- The Named NPCs line works only with the game in English.
 - In borderless window mode, dragging the menu near the edge of the screen can resize the game's window.
 - Tested on Windows 11 only.
 

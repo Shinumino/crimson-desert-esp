@@ -6,7 +6,7 @@ body:
     attributes:
       label: The mod's version
       description: It is in the zip's name and in the first line of README.txt.
-      placeholder: "1.1.0"
+      placeholder: "1.2.0"
     validations:
       required: true
   - type: textarea
