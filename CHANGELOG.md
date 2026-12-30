@@ -1,5 +1,19 @@
 # What changed
 
+## 1.3.0, for Crimson Desert 2.07.03
+
+- The long lists of the Creatures tab stand in folders with plain names, such as "Goods merchants" or "Wolves, foxes and hyenas", sorted by the
+  game's own encyclopedia. Named NPCs is in folders too. Companions and Your mount can be opened.
+- Objects stand in 22 folders on the Items tab, each name checked one by one. Each folder has its own colour, and the labels wear it.
+  If you had changed the Objects colour, every folder starts in that colour: click a folder's square, then Default, for its own.
+- Furniture has its own line under Others, in the game's five groups. Provision stands in folders by where a piece is worn.
+- What you change in the menu is not lost any more when another program holds the settings file: the mod keeps trying while the
+  game runs, until it is saved.
+- The backup search no longer takes the mod's own notes for an object, which showed a label on nothing. It is used only when the game's own list fails or is turned off.
+- After the game starts, the names on the Creatures tab can come some seconds later than before.
+
+To update from an older version: close the game and copy the new winmm.dll and GameOverlayKit.dll over the old ones. Your ticks are kept.
+
 ## 1.2.0, for Crimson Desert 2.07.03
 
 - When your pet goes away, for example when you get on your horse, its label goes too. Before, the label stayed where the pet had stood.
