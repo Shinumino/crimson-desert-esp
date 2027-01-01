@@ -8,6 +8,9 @@
   should have them, such as Animals > Wild. At first only Enemies > By faction and Enemies > Beasts have it ticked. Bosses never get one, because
   the game shows their health itself.
 - "Show life bar below" sets how hurt a creature must be. The Look tab has the bar's colour, its thickness, and percent or health points beside it.
+- Nexus's security scan cleared this version. It had held every older version.
+- ReShade: the mod and ReShade cannot be used together when ReShade is installed as `dxgi.dll`, because both need that file name. Older versions did
+  not work with it either.
 
 To update from an older version: close the game, delete `winmm.dll` and `GameOverlayKit.dll` from bin64, then copy `dxgi.dll` there. Your choices are
 kept. If you forget the two old files, the mod shows no labels, only a line in the corner of the screen that names them.
