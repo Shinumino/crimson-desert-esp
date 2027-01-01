@@ -6,7 +6,7 @@ body:
     attributes:
       label: The mod's version
       description: It is in the zip's name and in the first line of README.txt.
-      placeholder: "1.3.0"
+      placeholder: "1.4.0"
     validations:
       required: true
   - type: textarea
@@ -33,8 +33,8 @@ body:
     attributes:
       label: GameOverlayKit.log
       description: >
-        Copy it from the game's bin64 folder before you start the game again, because each start empties it. It names the folder where
-        your game is installed: if your Windows user name is in it, take it out first. Then paste the text or drag the file into this box.
-        Everybody can read it here. If gok_finder.exe did not make GameOverlayKit.dxgi, there may be no log yet: leave this empty.
+        Copy it from the game's bin64 folder before you start the game again, because each start empties it. It says when you
+        started the game, and names the folder where it is installed: if your Windows user name is in it, take it out first. Then paste the text or drag the file into this box.
+        Everybody can read it here. If there is no log, dxgi.dll was not started from that folder: leave this empty and say so.
     validations:
       required: false

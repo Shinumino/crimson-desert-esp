@@ -1,5 +1,17 @@
 # What changed
 
+## 1.4.0, for Crimson Desert 2.07.03
+
+- The mod is one file now, `dxgi.dll`. Copy it into the game's bin64 folder and play. There is no folder to drag onto a helper program any more, not
+  after a big Windows update either.
+- A hurt creature can have a small life bar under its name. Turn on "Life bars" in the Creatures tab, and tick the small box of each line that
+  should have them, such as Animals > Wild. At first only Enemies > By faction and Enemies > Beasts have it ticked. Bosses never get one, because
+  the game shows their health itself.
+- "Show life bar below" sets how hurt a creature must be. The Look tab has the bar's colour, its thickness, and percent or health points beside it.
+
+To update from an older version: close the game, delete `winmm.dll` and `GameOverlayKit.dll` from bin64, then copy `dxgi.dll` there. Your choices are
+kept. If you forget the two old files, the mod shows no labels, only a line in the corner of the screen that names them.
+
 ## 1.3.0, for Crimson Desert 2.07.03
 
 - The long lists of the Creatures tab stand in folders with plain names, such as "Goods merchants" or "Wolves, foxes and hyenas", sorted by the
